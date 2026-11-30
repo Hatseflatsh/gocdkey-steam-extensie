@@ -15,7 +15,7 @@
     const add = (tag, cls, text) => { const el = document.createElement(tag); el.className = cls; el.textContent = text; box.appendChild(el); return el; };
     add("h2", "gocdkey-title", "Prijscheck door Gocdkey.nl");
     if (data.lowest_official) add("p", "gocdkey-line", `Laagste officiële prijs: ${euro(data.lowest_official.price_eur)}${data.lowest_official.store ? ` bij ${data.lowest_official.store}` : ""}`);
-    if (data.lowest_keyshop) add("p", "gocdkey-line", `Laagste keyshopprijs: ${euro(data.lowest_keyshop.price_eur)}${data.lowest_keyshop.store ? ` bij ${data.lowest_keyshop.store}` : ""} (vóór eventuele servicekosten)`);
+    if (data.lowest_keyshop) add("p", "gocdkey-line", `Laagste keyshopprijs: ${euro(data.lowest_keyshop.price_eur)}${data.lowest_keyshop.store ? ` bij ${data.lowest_keyshop.store}` : ""} (excl. eventuele servicekosten/btw)`);
     if (data.lowest_ever) add("p", "gocdkey-line", `Laagste officiële prijs ooit: ${euro(data.lowest_ever.price_eur)}${data.lowest_ever.date && day(data.lowest_ever.date) ? ` (${day(data.lowest_ever.date)})` : ""}`);
     if (!data.lowest_official && !data.lowest_keyshop) add("p", "gocdkey-line", "Voor deze game heeft Gocdkey.nl nu geen prijs.");
     const link = add("a", "gocdkey-link", data.title ? `Alle prijzen van ${data.title} vergelijken` : "Alle prijzen vergelijken");

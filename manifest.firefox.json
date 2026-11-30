@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Gocdkey prijscheck voor Steam",
+  "short_name": "Gocdkey",
+  "version": "1.0.1",
+  "description": "Zie op een Steam-winkelpagina direct de laagste officiële prijs, keyshopprijs en laagste prijs ooit volgens Gocdkey.nl.",
+  "homepage_url": "https://gocdkey.nl",
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://store.steampowered.com/app/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://gocdkey.nl/*"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "prijs@gocdkey.nl",
+      "strict_min_version": "121.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}
