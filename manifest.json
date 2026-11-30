@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Gocdkey prijscheck voor Steam",
   "short_name": "Gocdkey",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zie op een Steam-winkelpagina de laagste prijs van die game bij andere winkels, volgens prijsvergelijker Gocdkey.nl.",
   "homepage_url": "https://gocdkey.nl",
   "icons": {
